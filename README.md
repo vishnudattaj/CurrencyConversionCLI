@@ -158,3 +158,9 @@ The unit tests use predefined exchange rates and sample JSON responses, allowing
 - [ ] Develop a REST API using Spring Boot.
 - [ ] Add user authentication.
 - [ ] Migrate file-based storage to a database.
+
+## Video Walkthrough
+
+Click the thumbnail below to watch the project demonstration.
+
+[![Currency Converter Video Walkthrough](https://img.youtube.com/vi/i4wmEz4iQy8/0.jpg)](https://youtu.be/i4wmEz4iQy8)
